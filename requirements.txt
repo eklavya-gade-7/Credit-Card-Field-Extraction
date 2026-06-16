@@ -1,0 +1,17 @@
+# Install order matters — see README.
+# PaddlePaddle and PaddleOCR must be installed FIRST (they use a custom index):
+#   python -m pip install paddlepaddle==3.2.0 -i https://www.paddlepaddle.org.cn/packages/stable/cpu/
+#   python -m pip install "paddleocr[all]"
+# Then:  python -m pip install -r requirements.txt
+
+# --- Backend (API + vision) ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+ultralytics>=8.3
+opencv-python>=4.9
+numpy>=1.26
+
+# --- Frontend ---
+streamlit>=1.36
+requests>=2.31

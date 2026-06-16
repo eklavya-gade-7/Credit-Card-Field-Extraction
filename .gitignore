@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- Local editor / tooling ---
+.claude/
+.vscode/
+.DS_Store
+
+# --- REAL card images: never commit (contain real PANs / names) ---
+WhatsApp Image*.jpeg
+trial_image.*
+yolo_result.jpg
+_redact_demos.py
+
+# --- Runtime debug crops (may contain card data) ---
+backend/debug_*.jpg
+
+# --- Large model weights (distribute separately if you prefer) ---
+# models/*.pt
